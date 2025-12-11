@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Placement Manager</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        p {
+            color: #555;
+            margin-bottom: 25px;
+        }
+        a.button {
+            display: inline-block;
+            padding: 10px 22px;
+            margin: 8px;
+            text-decoration: none;
+            color: #fff;
+            background: #4c70ff;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+        a.button.login {
+            background: #2e7d32; /* green for login */
+        }
+        a.button.admin {
+            background: #ff7043;
+        }
+        a.button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Campus Placement Manager</h1>
+    <p>Select how you want to continue.</p>
+
+    <!-- Student Registration -->
+    <a href="Student.html" class="button">Student Registration</a>
+
+    <!-- Student Login -->
+    <a href="StudentLogin.html" class="button login">Student Login</a>
+
+    <!-- Admin Login -->
+    <a href="admin-login.html" class="button admin">Admin Login</a>
+</div>
+</body>
+</html>
